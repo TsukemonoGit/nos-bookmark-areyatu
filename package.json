@@ -18,7 +18,7 @@
     "nostr-login": "^1.7.8 ",
     "rx-nostr": "^2.7.3",
     "solid-devtools": "^0.33.0  ",
-    "solid-js": "^1.9.5"
+    "solid-js": "^1.9.20"
   },
   "devDependencies": {
     "@suid/vite-plugin": "^0.4.1",
