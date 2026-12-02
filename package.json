@@ -10,12 +10,12 @@
     "test": "vitest"
   },
   "dependencies": {
+    "@konemono/nostr-login": "^1.16.1",
     "@noble/ciphers": "^0.6.0",
     "@nostr-dev-kit/ndk": "^2.12.0",
     "@solidjs/meta": "^0.29.4",
     "@suid/icons-material": "*",
     "@suid/material": "*",
-    "nostr-login": "^1.7.8 ",
     "rx-nostr": "^2.7.3",
     "solid-devtools": "^0.33.0  ",
     "solid-js": "^1.9.20"
